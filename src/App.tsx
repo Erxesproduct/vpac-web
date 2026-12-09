@@ -1,13 +1,18 @@
 import { useMemo, useState } from 'react';
 import {
+  CheckCircle2,
   Clock,
+  Eye,
   MapPin,
   Minus,
   Phone,
   Plus,
   Search,
+  ShieldCheck,
   ShoppingBag,
+  Sparkles,
   Trash2,
+  Truck,
   X,
 } from 'lucide-react';
 import { catalog, formatMnt, getEffectivePrice } from './data/catalog';
@@ -21,12 +26,23 @@ import type { CartItem, Product } from './types';
 
 type SortOption = 'featured' | 'price-asc' | 'price-desc';
 
+const FREE_DELIVERY_THRESHOLD = 60000;
+
 export default function App() {
+  const [ageVerified, setAgeVerified] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('vpac_age_verified') === '1';
+    } catch {
+      return false;
+    }
+  });
   const [selectedCategory, setSelectedCategory] = useState<number | 'all'>('all');
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState<SortOption>('featured');
   const [cart, setCart] = useState<CartItem[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
+  const [activeProduct, setActiveProduct] = useState<Product | null>(null);
+  const [activeImageIdx, setActiveImageIdx] = useState(0);
   const [deliveryZone, setDeliveryZone] = useState<DeliveryZoneId>('ub-standard');
   const [customerPhone, setCustomerPhone] = useState('');
   const [customerAddress, setCustomerAddress] = useState('');
@@ -35,6 +51,11 @@ export default function App() {
     total: number;
     statusLabel: string;
   } | null>(null);
+
+  const spotlightProducts = useMemo(
+    () => catalog.products.filter((p) => p.images.length > 0).slice(0, 4),
+    [],
+  );
 
   const filteredProducts = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -64,6 +85,22 @@ export default function App() {
   const grandTotal = subtotal + deliveryFee;
   const selectedZoneObj =
     DELIVERY_ZONES.find((z) => z.id === deliveryZone) ?? DELIVERY_ZONES[0];
+  const remainingForFreeDelivery = Math.max(0, FREE_DELIVERY_THRESHOLD - subtotal);
+  const freeDeliveryProgress = Math.min(100, (subtotal / FREE_DELIVERY_THRESHOLD) * 100);
+
+  function verifyAge() {
+    try {
+      localStorage.setItem('vpac_age_verified', '1');
+    } catch {
+      // ignore storage errors
+    }
+    setAgeVerified(true);
+  }
+
+  function openQuickView(product: Product) {
+    setActiveProduct(product);
+    setActiveImageIdx(0);
+  }
 
   function addToCart(product: Product) {
     setCart((prev) => {
@@ -98,7 +135,7 @@ export default function App() {
         <div className="container topbar-inner">
           <span>21+ Насанд хүрэгчдэд зориулсан бүтээгдэхүүн</span>
           <span>
-            {shop.address} · Утас: {shop.phone}
+            60,000₮-с дээш захиалга УБ дотор үнэгүй хүргэлттэй · Утас: {shop.phone}
           </span>
         </div>
       </div>
@@ -141,36 +178,76 @@ export default function App() {
         <section className="hero">
           <div className="container hero-grid">
             <div>
-              <div className="hero-eyebrow">VPAC VAPE STORE · {catalog.totalCount} БҮТЭЭГДЭХҮҮН</div>
+              <div className="hero-eyebrow">
+                <Sparkles size={14} /> VPAC VAPE STORE · {catalog.totalCount} БҮТЭЭГДЭХҮҮН
+              </div>
               <h1>Вейп төхөөрөмж, шингэн ба шүүлтүүрийн албан ёсны дэлгүүр</h1>
               <p>
                 {shop.address}. {shop.deliveryRule}
               </p>
+              <div className="hero-actions">
+                <a href="#catalog" className="btn-primary">
+                  <ShoppingBag size={16} /> Бүтээгдэхүүн үзэх
+                </a>
+                <a href={`tel:${shop.phone}`} className="btn-secondary">
+                  <Phone size={16} /> {shop.phone}
+                </a>
+              </div>
             </div>
-            <div className="hero-meta">
-              <div className="info-card">
-                <div className="info-card-label">
-                  <MapPin size={12} style={{ verticalAlign: 'middle' }} /> Хаяг
+
+            <div className="hero-showcase">
+              {spotlightProducts.map((item) => (
+                <div
+                  key={item.id}
+                  className="spotlight-card"
+                  onClick={() => openQuickView(item)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') openQuickView(item);
+                  }}
+                >
+                  <img src={item.images[0]} alt={item.name} />
+                  <div className="spotlight-meta">
+                    <div className="spotlight-name">{item.name}</div>
+                    <div className="spotlight-price">{formatMnt(getEffectivePrice(item))}</div>
+                  </div>
                 </div>
-                <div className="info-card-value">{shop.address}</div>
+              ))}
+            </div>
+          </div>
+
+          <div className="container features-strip">
+            <div className="info-card">
+              <div className="info-card-label">
+                <Truck size={14} /> Хүргэлтийн нөхцөл
               </div>
-              <div className="info-card">
-                <div className="info-card-label">
-                  <Clock size={12} style={{ verticalAlign: 'middle' }} /> Цагийн хуваарь
-                </div>
-                <div className="info-card-value">{shop.hours}</div>
+              <div className="info-card-value">
+                УБ 7,500₮ · 60,000₮-с дээш үнэгүй
               </div>
-              <div className="info-card">
-                <div className="info-card-label">
-                  <Phone size={12} style={{ verticalAlign: 'middle' }} /> Холбогдох
-                </div>
-                <div className="info-card-value">{shop.phone}</div>
+            </div>
+            <div className="info-card">
+              <div className="info-card-label">
+                <MapPin size={14} /> Дэлгүүрийн хаяг
               </div>
+              <div className="info-card-value">{shop.address}</div>
+            </div>
+            <div className="info-card">
+              <div className="info-card-label">
+                <Clock size={14} /> Цагийн хуваарь
+              </div>
+              <div className="info-card-value">{shop.hours}</div>
+            </div>
+            <div className="info-card">
+              <div className="info-card-label">
+                <ShieldCheck size={14} /> Баталгаатай төлбөр
+              </div>
+              <div className="info-card-value">QPay &amp; eBarimt баримт</div>
             </div>
           </div>
         </section>
 
-        <section className="container">
+        <section id="catalog" className="container">
           <div className="toolbar">
             <div className="pills" role="tablist" aria-label="Ангилал">
               <button
@@ -212,7 +289,7 @@ export default function App() {
 
               return (
                 <article key={product.id} className="card">
-                  <div className="card-img-wrap">
+                  <div className="card-img-wrap" onClick={() => openQuickView(product)}>
                     {imgUrl ? (
                       <img src={imgUrl} alt={product.name} loading="lazy" />
                     ) : (
@@ -221,23 +298,53 @@ export default function App() {
                     {product.featured && <span className="badge">Онцлох</span>}
                   </div>
                   <div className="card-body">
-                    <h2 className="card-title">{product.name}</h2>
+                    <h2 className="card-title" onClick={() => openQuickView(product)}>
+                      {product.name}
+                    </h2>
                     <div className="card-sku">SKU: {product.sku}</div>
                     <div className="price-row">
                       <span className="price">{formatMnt(effectivePrice)}</span>
                       {hasSale && <span className="price-old">{formatMnt(product.price)}</span>}
                     </div>
-                    <button
-                      type="button"
-                      className="btn-primary"
-                      onClick={() => addToCart(product)}
-                    >
-                      <ShoppingBag size={16} /> Сагсанд нэмэх
-                    </button>
+                    <div className="card-actions">
+                      <button
+                        type="button"
+                        className="btn-primary"
+                        onClick={() => addToCart(product)}
+                      >
+                        <ShoppingBag size={16} /> Сагсанд нэмэх
+                      </button>
+                      <button
+                        type="button"
+                        className="btn-secondary"
+                        onClick={() => openQuickView(product)}
+                        aria-label="Дэлгэрэнгүй"
+                      >
+                        <Eye size={16} />
+                      </button>
+                    </div>
                   </div>
                 </article>
               );
             })}
+          </div>
+        </section>
+
+        <section className="status-section">
+          <div className="container">
+            <h2 style={{ margin: 0, fontSize: 22 }}>Захиалгын үе шат ба хүргэлт</h2>
+            <p style={{ color: 'var(--muted)', margin: '6px 0 0' }}>
+              {shop.paymentRule}
+            </p>
+            <div className="status-grid">
+              {ORDER_STATUSES.slice(0, 5).map((st, idx) => (
+                <div key={st.key} className="status-step">
+                  <div className="status-step-num">АЛХАМ 0{idx + 1}</div>
+                  <div className="status-step-title">{st.label}</div>
+                  <div className="status-step-desc">{st.description}</div>
+                </div>
+              ))}
+            </div>
           </div>
         </section>
       </main>
@@ -271,6 +378,74 @@ export default function App() {
         </div>
       </footer>
 
+      {activeProduct && (
+        <div className="modal-backdrop" onClick={() => setActiveProduct(null)}>
+          <div className="modal" onClick={(e) => e.stopPropagation()}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14 }}>
+              <strong>Бүтээгдэхүүний дэлгэрэнгүй</strong>
+              <button
+                type="button"
+                className="qty-btn"
+                onClick={() => setActiveProduct(null)}
+                aria-label="Хаах"
+              >
+                <X size={16} />
+              </button>
+            </div>
+            <div className="modal-grid">
+              <div>
+                {activeProduct.images[activeImageIdx] && (
+                  <img
+                    src={activeProduct.images[activeImageIdx]}
+                    alt={activeProduct.name}
+                    className="modal-main-img"
+                  />
+                )}
+                {activeProduct.images.length > 1 && (
+                  <div className="thumbs">
+                    {activeProduct.images.map((url, idx) => (
+                      <img
+                        key={url}
+                        src={url}
+                        alt={`${activeProduct.name} ${idx + 1}`}
+                        className={`thumb ${idx === activeImageIdx ? 'active' : ''}`}
+                        onClick={() => setActiveImageIdx(idx)}
+                      />
+                    ))}
+                  </div>
+                )}
+              </div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+                <h2 style={{ margin: 0 }}>{activeProduct.name}</h2>
+                <div className="card-sku">SKU: {activeProduct.sku}</div>
+                <div className="price" style={{ fontSize: 24 }}>
+                  {formatMnt(getEffectivePrice(activeProduct))}
+                </div>
+                {activeProduct.shortDescription && (
+                  <p style={{ color: 'var(--muted)', margin: 0, lineHeight: 1.6 }}>
+                    {activeProduct.shortDescription}
+                  </p>
+                )}
+                <div style={{ fontSize: 13, color: 'var(--muted)' }}>
+                  <CheckCircle2 size={14} style={{ verticalAlign: 'middle', color: 'var(--success)' }} />{' '}
+                  Улаанбаатар хотод 60,000₮-с дээш үнэгүй хүргэлттэй
+                </div>
+                <button
+                  type="button"
+                  className="btn-primary"
+                  onClick={() => {
+                    addToCart(activeProduct);
+                    setActiveProduct(null);
+                  }}
+                >
+                  <ShoppingBag size={16} /> Сагсанд нэмэх
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
       {cartOpen && (
         <div className="drawer-backdrop" onClick={() => setCartOpen(false)}>
           <aside className="drawer" onClick={(e) => e.stopPropagation()}>
@@ -286,6 +461,22 @@ export default function App() {
               </button>
             </div>
             <div className="drawer-body">
+              {cart.length > 0 && deliveryZone === 'ub-standard' && (
+                <div className="info-card" style={{ padding: 12 }}>
+                  <div style={{ fontSize: 12, color: 'var(--text)' }}>
+                    {remainingForFreeDelivery === 0
+                      ? 'Та үнэгүй хүргэлтийн болзол хангалаа!'
+                      : `Үнэгүй хүргэлт авахад ${formatMnt(remainingForFreeDelivery)} дутуу байна`}
+                  </div>
+                  <div className="progress-track">
+                    <div
+                      className="progress-fill"
+                      style={{ width: `${freeDeliveryProgress}%` }}
+                    />
+                  </div>
+                </div>
+              )}
+
               {cart.length === 0 ? (
                 <p style={{ color: 'var(--muted)' }}>Таны сагс хоосон байна.</p>
               ) : (
@@ -418,6 +609,23 @@ export default function App() {
               )}
             </div>
           </aside>
+        </div>
+      )}
+
+      {!ageVerified && (
+        <div className="modal-backdrop">
+          <div className="modal" style={{ width: 'min(440px, 100%)', textAlign: 'center' }}>
+            <div className="hero-eyebrow" style={{ marginBottom: 12 }}>
+              21+ НАСНЫ БАТАЛГААЖУУЛАЛТ
+            </div>
+            <h2 style={{ margin: '0 0 10px' }}>{shop.name}</h2>
+            <p style={{ color: 'var(--muted)', margin: '0 0 20px', lineHeight: 1.6 }}>
+              Энэхүү цахим дэлгүүр нь 21 ба түүнээс дээш насны насанд хүрэгчдэд зориулсан бүтээгдэхүүн худалдаалдаг. Та 21 нас хүрсэн үү?
+            </p>
+            <button type="button" className="btn-primary" style={{ width: '100%' }} onClick={verifyAge}>
+              Тийм, би 21+ настай
+            </button>
+          </div>
         </div>
       )}
     </div>
