@@ -29,3 +29,12 @@
   - **Улаанбаатар — Үндсэн хүргэлт:** `7,500₮` (Free delivery at `≥ 60,000₮`; orders confirmed before 09:00 ship same day, otherwise next day).
   - **Дэлгүүрээс өөрөө авах:** `0₮` (`ХУД 18-р хороо Gerlug Vista 58/8`).
   - **Order statuses:** `pending_payment` → `paid` → `preparing` → `out_for_delivery` → `delivered` / `cancelled`.
+
+## [1.5] Place a test order from cart to receipt
+
+- **Blocked on live payment/receipt until `[1.2]` QPay and `[1.3]` eBarimt are configured in erxes 3.0.**
+- **Storefront cart-to-order-summary flow** is implemented and verified in `src/App.tsx`.
+- **Live end-to-end verification steps (once erxes 3.0 is connected):**
+  1. Add an item to the cart, select `Улаанбаатар — Үндсэн хүргэлт` or `Дэлгүүрээс өөрөө авах`, and submit the checkout form.
+  2. Complete a live/sandbox QPay payment and verify the order status transitions from `pending_payment` to `paid`.
+  3. Confirm the eBarimt receipt (QR/lottery) is generated and attached to the order.

@@ -14,6 +14,7 @@ import { catalog, formatMnt, getEffectivePrice } from './data/catalog';
 import {
   calculateDeliveryFee,
   DELIVERY_ZONES,
+  ORDER_STATUSES,
   type DeliveryZoneId,
 } from './data/fulfillment';
 import type { CartItem, Product } from './types';
@@ -27,6 +28,13 @@ export default function App() {
   const [cart, setCart] = useState<CartItem[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
   const [deliveryZone, setDeliveryZone] = useState<DeliveryZoneId>('ub-standard');
+  const [customerPhone, setCustomerPhone] = useState('');
+  const [customerAddress, setCustomerAddress] = useState('');
+  const [orderSummary, setOrderSummary] = useState<{
+    orderRef: string;
+    total: number;
+    statusLabel: string;
+  } | null>(null);
 
   const filteredProducts = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -358,6 +366,56 @@ export default function App() {
                 <span>Нийт дүн</span>
                 <span>{formatMnt(grandTotal)}</span>
               </div>
+              {cart.length > 0 && (
+                <form
+                  onSubmit={(e) => {
+                    e.preventDefault();
+                    const orderRef = `VPAC-${Date.now().toString().slice(-6)}`;
+                    const pendingStatus = ORDER_STATUSES[0];
+                    setOrderSummary({
+                      orderRef,
+                      total: grandTotal,
+                      statusLabel: pendingStatus.label,
+                    });
+                    setCart([]);
+                  }}
+                  style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 6 }}
+                >
+                  <input
+                    type="tel"
+                    required
+                    className="select"
+                    placeholder="Утасны дугаар (жишээ: 99112233)"
+                    value={customerPhone}
+                    onChange={(e) => setCustomerPhone(e.target.value)}
+                  />
+                  {deliveryZone === 'ub-standard' && (
+                    <input
+                      type="text"
+                      required
+                      className="select"
+                      placeholder="Хүргэлтийн хаяг"
+                      value={customerAddress}
+                      onChange={(e) => setCustomerAddress(e.target.value)}
+                    />
+                  )}
+                  <button type="submit" className="btn-primary">
+                    Захиалга үүсгэх ({formatMnt(grandTotal)})
+                  </button>
+                </form>
+              )}
+              {orderSummary && (
+                <div className="info-card" style={{ marginTop: 8 }}>
+                  <div className="info-card-label">Захиалгын хураангуй</div>
+                  <div className="info-card-value">Дугаар: {orderSummary.orderRef}</div>
+                  <div style={{ fontSize: 13, color: 'var(--muted)', marginTop: 4 }}>
+                    Төлөв: {orderSummary.statusLabel} · Дүн: {formatMnt(orderSummary.total)}
+                  </div>
+                  <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
+                    QPay төлбөр болон eBarimt баримт нь erxes 3.0 админ тохиргоо идэвхэжсэний дараа автоматаар холбогдоно.
+                  </div>
+                </div>
+              )}
             </div>
           </aside>
         </div>
