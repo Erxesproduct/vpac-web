@@ -232,6 +232,7 @@ export default function App() {
   const { shop } = catalog;
   const isHome = location.pathname === '/';
   const isProducts = location.pathname === '/products';
+  const isAbout = location.pathname === '/about';
 
   return (
     <div>
@@ -267,6 +268,9 @@ export default function App() {
                 {cat.name === 'Шүүлтүүр, дагалдах хэрэгсэл' ? 'Шүүлтүүр' : cat.name}
               </Link>
             ))}
+            <Link to="/about" className={`nav-link ${isAbout ? 'active' : ''}`}>
+              Бидний тухай
+            </Link>
           </nav>
 
           <div className="search-wrap">
@@ -320,6 +324,20 @@ export default function App() {
                             <a href={`tel:${shop.phone}`} className="btn-secondary">
                               <Phone size={16} /> {shop.phone}
                             </a>
+                          </div>
+                          <div className="hero-stats">
+                            <div className="hero-stat">
+                              <div className="hero-stat-value">{catalog.totalCount}+</div>
+                              <div className="hero-stat-label">Оригинал бүтээгдэхүүн</div>
+                            </div>
+                            <div className="hero-stat">
+                              <div className="hero-stat-value">60,000₮+</div>
+                              <div className="hero-stat-label">УБ хот дотор үнэгүй</div>
+                            </div>
+                            <div className="hero-stat">
+                              <div className="hero-stat-value">Өдөр бүр</div>
+                              <div className="hero-stat-label">Gerlug Vista 58/8</div>
+                            </div>
                           </div>
                         </div>
 
@@ -495,34 +513,117 @@ export default function App() {
               </section>
             }
           />
+          <Route
+            path="/about"
+            element={
+              <section className="section" style={{ paddingTop: 32 }}>
+                <div className="container">
+                  <div className="hero-card" style={{ marginBottom: 24 }}>
+                    <div className="hero-eyebrow">БИДНИЙ ТУХАЙ</div>
+                    <h1 style={{ margin: '0 0 12px', fontSize: 'clamp(26px, 3.2vw, 38px)' }}>
+                      {shop.name} — Албан ёсны вейп дэлгүүр
+                    </h1>
+                    <p style={{ margin: 0, color: 'var(--muted)', maxWidth: '70ch', lineHeight: 1.7 }}>
+                      VPAC VAPE STORE нь Улаанбаатар хотод оригинал вейп төхөөрөмж, шингэн болон
+                      шүүлтүүр, дагалдах хэрэгслийг баталгаатай чанартайгаар хэрэглэгчдэдээ хүргэдэг
+                      албан ёсны дэлгүүр юм.
+                    </p>
+                  </div>
+
+                  <div className="about-grid">
+                    <div className="about-card">
+                      <h3>Дэлгүүрийн хаяг</h3>
+                      <p>{shop.address}</p>
+                      <p style={{ marginTop: 8 }}>{shop.hours}</p>
+                    </div>
+                    <div className="about-card">
+                      <h3>Хүргэлтийн нөхцөл</h3>
+                      <p>
+                        Улаанбаатар хот дотор хүргэлтийн төлбөр 7,500₮. 60,000₮-с дээш захиалгад
+                        хүргэлт үнэгүй. Өглөө 09:00 цагаас өмнө баталгаажсан захиалга тухайн өдөртөө
+                        хүргэгдэнэ.
+                      </p>
+                    </div>
+                    <div className="about-card">
+                      <h3>Холбоо барих</h3>
+                      <p>Утас: {shop.phone}</p>
+                      <p>И-мэйл: {shop.email}</p>
+                      <div className="social-links" style={{ marginTop: 14 }}>
+                        <a href={shop.socials.facebook} target="_blank" rel="noreferrer" className="social-link">
+                          Facebook
+                        </a>
+                        <a href={shop.socials.instagram} target="_blank" rel="noreferrer" className="social-link">
+                          Instagram
+                        </a>
+                        <a href={shop.socials.youtube} target="_blank" rel="noreferrer" className="social-link">
+                          YouTube
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            }
+          />
         </Routes>
       </main>
 
       <footer className="footer">
-        <div className="container footer-grid">
-          <div>
-            <h3>{shop.name}</h3>
-            <p>{shop.address}</p>
-            <p>{shop.hours}</p>
-          </div>
-          <div>
-            <h3>Холбоо барих</h3>
-            <p>Утас: {shop.phone}</p>
-            <p>И-мэйл: {shop.email}</p>
-          </div>
-          <div>
-            <h3>Сошиал сувгууд</h3>
-            <div className="social-links">
-              <a href={shop.socials.facebook} target="_blank" rel="noreferrer" className="social-link">
-                Facebook
-              </a>
-              <a href={shop.socials.instagram} target="_blank" rel="noreferrer" className="social-link">
-                Instagram
-              </a>
-              <a href={shop.socials.youtube} target="_blank" rel="noreferrer" className="social-link">
-                YouTube
-              </a>
+        <div className="container">
+          <div className="footer-grid">
+            <div>
+              <div className="footer-brand">
+                <img src="/vpac-logo.jpg" alt={shop.name} />
+                <div>
+                  <h3 style={{ margin: 0, fontSize: 17 }}>{shop.name}</h3>
+                  <span style={{ fontSize: 12, color: 'var(--muted)' }}>
+                    АЛБАН ЁСНЫ ЦАХИМ ДЭЛГҮҮР
+                  </span>
+                </div>
+              </div>
+              <p style={{ margin: '0 0 8px', lineHeight: 1.6 }}>
+                Оригинал вейп төхөөрөмж, шингэн, шүүлтүүр ба дагалдах хэрэгслийн албан ёсны
+                худалдаа.
+              </p>
             </div>
+            <div>
+              <h3>Цэс</h3>
+              <div className="footer-links">
+                <Link to="/">Нүүр</Link>
+                <Link to="/products">Бүх бараа</Link>
+                {catalog.categories.map((cat) => (
+                  <Link key={cat.id} to={`/products?category=${cat.id}`}>
+                    {cat.name}
+                  </Link>
+                ))}
+                <Link to="/about">Бидний тухай</Link>
+              </div>
+            </div>
+            <div>
+              <h3>Дэлгүүрийн хаяг</h3>
+              <p style={{ margin: '0 0 8px', lineHeight: 1.6 }}>{shop.address}</p>
+              <p style={{ margin: 0, lineHeight: 1.6 }}>{shop.hours}</p>
+            </div>
+            <div>
+              <h3>Холбоо барих</h3>
+              <p style={{ margin: '0 0 6px' }}>Утас: {shop.phone}</p>
+              <p style={{ margin: '0 0 12px' }}>И-мэйл: {shop.email}</p>
+              <div className="social-links">
+                <a href={shop.socials.facebook} target="_blank" rel="noreferrer" className="social-link">
+                  Facebook
+                </a>
+                <a href={shop.socials.instagram} target="_blank" rel="noreferrer" className="social-link">
+                  Instagram
+                </a>
+                <a href={shop.socials.youtube} target="_blank" rel="noreferrer" className="social-link">
+                  YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <span>© {new Date().getFullYear()} {shop.name}. Бүх эрх хуулиар хамгаалагдсан.</span>
+            <span>21+ Насанд хүрэгчдэд зориулсан бүтээгдэхүүн</span>
           </div>
         </div>
       </footer>
