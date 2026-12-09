@@ -1,0 +1,942 @@
+{
+  "shop": {
+    "id": 2112,
+    "name": "VPAC VAPE STORE",
+    "logo": "https://cdn.zochil.shop/31c64713-208b-4a24-a940-768379d445fe.jpg",
+    "phone": "77011000",
+    "email": "vpaczone@gmail.com",
+    "address": "ХУД 18-р хороо Gerlug Vista 58/8 зүүн урд талд",
+    "hours": "Даваа–Баасан 10:00–20:00 · Бямба, Ням 10:00–19:00",
+    "currency": "MNT",
+    "currencySymbol": "₮",
+    "paymentRule": "Та авах бүтээгдэхүүнийхээ үнийн дүнг 100% өөрт өгсөн гүйлгээний захиалгын дугаарыг бичиж, шилжүүлснээр баталгаажна.",
+    "deliveryRule": "Захиалга хийсний маргааш хүргэлтийн ХК-аар дамжуулан хүргэгдэнэ. Тухайн өдөр гарах захиалгууд өглөөний 9:00 хүртэл баталгаажсан захиалгууд хүргэлтэнд орно",
+    "socials": {
+      "facebook": "https://www.facebook.com/share/y6A2QBWKYRgqJrRG/?mibextid=LQQJ4d",
+      "instagram": "https://www.instagram.com/vpac_vapestore/profilecard/?igsh=aXdxbTJsNDk4MmRj",
+      "youtube": "https://www.youtube.com/channel/UC1MeqkNpFCYr7-81ARKiKXg"
+    }
+  },
+  "categories": [
+    {
+      "id": 7320,
+      "name": "Шүүлтүүр, дагалдах хэрэгсэл",
+      "count": 21
+    },
+    {
+      "id": 7294,
+      "name": "Шингэн",
+      "count": 9
+    },
+    {
+      "id": 7292,
+      "name": "VAPE",
+      "count": 19
+    }
+  ],
+  "products": [
+    {
+      "id": 953994,
+      "name": "Voopoo Argus G4",
+      "sku": "VPAC-953994",
+      "price": 150000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": true,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/cb391cfc-7f2e-4f41-bbaa-00c734bfcc6b.jpg",
+        "https://cdn.zochil.shop/aa07726b-6849-4a2b-88a7-1bc8f5f3d8dd.jpg",
+        "https://cdn.zochil.shop/38e10949-9f19-4d26-828a-2f7cbf5be206.jpg",
+        "https://cdn.zochil.shop/6a35281e-c445-4eb4-b17f-80d1445b6f26.jpg",
+        "https://cdn.zochil.shop/e2fb4b06-a286-4324-9fe9-966150381dee.jpg",
+        "https://cdn.zochil.shop/df79b11b-6ecf-455f-a332-6c6c35953346.jpg",
+        "https://cdn.zochil.shop/44b59f99-2ccb-4aaf-98bb-37be4afef475.jpg"
+      ],
+      "shortDescription": "VOOPOO ARGUS G4 ⚡\n\nШинэ үеийн ARGUS цувралын хүч, технологи нэг дор.\n\nARGUS G4 нь минималист дизайн, тод дэлгэц, авсаархан биетэйгээрээ өдөр тутмын хэрэглээнд тохирсон шинэ үеийн pod төхөөрөмж юм.\n\n✨ Онцлох зүйлс\n\n* 🔋 1650mAh багтаамжтай battery\n* ⚡ 35W хүртэл power\n* 🖥️ 0.85” HD дэлгэц\n* 🔌 Type-C 2A хурдан цэнэглэлт\n* 💨 Тохируулгатай airflow\n* 🧩 Multi-Ohm Cartridge технологи\n* 🎨 Premium, modern дизайн\n\nARGUS G4 — жижиг биед том боломж."
+    },
+    {
+      "id": 838739,
+      "name": "Airmate",
+      "sku": "77809",
+      "price": 160000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": true,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/c4bd2b96-2aff-4244-a591-2936e250c4a5.jpg"
+      ],
+      "shortDescription": "SMOK AIRMATE KIT (POWERBANK)\n\nХалаасанд багтах ч, бүтэн өдөр хангах шийдэл.\n\n⚙️ Үзүүлэлт:\n\t•\t🔋 2500mAh powerbank + 500mAh device\n\t•\t⚡ Max 15W output  ￼\n\t•\t🔌 Type-C fast charging + magnetic charging\n\t•\t💧 2ml pod (0.8Ω / 1.0Ω mesh coil)  ￼\n\t•\t🎯 Draw activated (товч дарах шаардлагагүй)\n\t•\t✨ LED / animation display гэрэлтүүлэг  ￼\n\t•\t🧲 Powerbank дээр наагаад шууд цэнэглэнэ\n\t•\t🚬 Filter drip tip – cigarette feel"
+    },
+    {
+      "id": 745458,
+      "name": "Voopoo Drag s3",
+      "sku": "VPAC-745458",
+      "price": 185000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": true,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/631be694-8ebf-4c2d-998d-baefb0dd0428.jpg"
+      ],
+      "shortDescription": "DRAG S3 нь 3000mAh батерейтай бөгөөд, авсаархан биетэй. Түгждэг 0.96 инчийн дэлгэцтэй тул аюулгүй байдал болон хэрэглэх үеийн хэрэгцээг төгс тэнцвэржүүлдэг. \n\nОнцлог шинж чанарууд:\n(1) 3000 мАh батерейгаар ажилладаг тул өмнөх үеийнхээс 25% илүү удаан ажиллах боломжтой."
+    },
+    {
+      "id": 745452,
+      "name": "Vmate Mini",
+      "sku": "VPAC-745452",
+      "price": 55000,
+      "salePrice": 50000,
+      "stock": 1,
+      "featured": true,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/2b68f184-065f-4e8c-9a8e-cfd93fb202ca.jpg"
+      ],
+      "shortDescription": "Үзүүлэлтүүд:\nЗагвар: VMATE mini\nХэмжээ: 29.9 мм x 16.3 мм x 88.3 мм\nХамгийн их ватт: 30 ватт хүртэл\nБатерей: 1000mAh\nБатерей: USB‑C хурдан цэнэглэгч\nПодны багтаамж: VMATE под \nЖин: 30 грамм\n\nБагцад :\n1 x VOOPOO VMATE mini\n1 x VOOPOO VMATE картридж (0.7 ом)\n1 x Хэрэглэгчийн гарын авлага"
+    },
+    {
+      "id": 626845,
+      "name": "Nasty Juice 3.5%",
+      "sku": "VPAC-626845",
+      "price": 38000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": true,
+      "categoryIds": [
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/ac44cc0a-be83-4170-b139-fed99f3b800b.jpg"
+      ],
+      "shortDescription": "Nasty WTF (World Tastiest Flavor) 🇲🇾 \n🌎 Дэлхийн хамгийн амттай вэйп шингэн гэж нэрлэгддэг Nasty WTF цуврал манай дэлгүүрт бэлэн ирлээ! Чанар, өвөрмөц амтыг мэдрэхийг хүсвэл туршаад үзээрэй!\n\n🆕 3.5% (30ML) – Жимслэг, анхилуун амттай:\n\n🍇 Grape Ice – Шинэхэн усан үзэм + мөстэй сэрүүцэх мэдрэмж"
+    },
+    {
+      "id": 193363,
+      "name": "Alchemaster 35mg/30ml",
+      "sku": "111122233",
+      "price": 35000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": true,
+      "categoryIds": [
+        7294,
+        7294,
+        7294,
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e783cbc1-685e-4d97-9226-2b1f25e0fe96.jpg",
+        "https://cdn.zochil.shop/c5b3c29d-3045-483a-9029-67161596bc1b.jpg",
+        "https://cdn.zochil.shop/eeb6f6d0-cc95-4e3b-bbee-93dec1e51782.jpg",
+        "https://cdn.zochil.shop/c38f15b7-9a2f-4707-a13c-e03db62a623f.jpg",
+        "https://cdn.zochil.shop/43b60649-b224-450d-b9a2-d1c5d2dcde45.jpg",
+        "https://cdn.zochil.shop/a9c9edc3-0bda-4573-b507-cf213ab06583.jpg"
+      ],
+      "shortDescription": "35mg - никотин агуулагдсан 30мл хэмжээтай"
+    },
+    {
+      "id": 1008801,
+      "name": "VPAC ICE MINT",
+      "sku": "VPAC-1008801",
+      "price": 35000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/698b2a58-b0c9-4e20-a765-fb18a684e02f.jpg"
+      ],
+      "shortDescription": "ICE MINT шингэн 3% никотин агуулсан 30мл хэмжээтэй зөвхөн ПОДСИСТЕМ-д ашиглана"
+    },
+    {
+      "id": 985590,
+      "name": "Alchemaster 60ML 0.3%",
+      "sku": "VPAC-985590",
+      "price": 40000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/3ffdb9eb-91f4-4783-8223-5d492769f4b0.jpg"
+      ],
+      "shortDescription": "Бага никотин буюу 0.3% \nBOXMOD -д ашиглана"
+    },
+    {
+      "id": 955578,
+      "name": "Voopoo Vmate Max 2",
+      "sku": "VPAC-955578",
+      "price": 145000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/0543bbf1-a524-42bd-8cde-d267b81d8143.jpg",
+        "https://cdn.zochil.shop/437b218f-8d08-4ddf-8413-1f4ce3fe26c7.jpg",
+        "https://cdn.zochil.shop/731346aa-251e-4720-86e6-019246f0c38d.jpg",
+        "https://cdn.zochil.shop/2c5248af-04d7-41f1-9407-81c25b1a5f93.jpg",
+        "https://cdn.zochil.shop/6a168134-aafe-4acb-9abd-c13e119abdcf.jpg",
+        "https://cdn.zochil.shop/49cb1336-c4ba-4e97-93e5-7a4c075dd63f.jpg"
+      ],
+      "shortDescription": "VOOPOO VMATE MAX 2 ⚡\n\nVMATE цувралын MAX түвшний гүйцэтгэл.\n\nVOOPOO VMATE MAX 2 нь минималист, premium дизайн болон ухаалаг технологийг хослуулсан авсаархан pod төхөөрөмж. Өдөр тутмын хэрэглээнд эвтэйхэн атлаа илүү дэвшилтэт мэдрэмжийг санал болгоно.\n\n✨ Онцлох зүйлс\n\n* 🔋 Өндөр багтаамжтай battery\n* ⚡ Хүчирхэг, тогтвортой ажиллагаа\n* 🖥️ Тод өнгөт дэлгэц\n* 💨 Airflow тохируулгатай\n* 🔌 Type-C хурдан цэнэглэлт\n* 🧩 VMATE cartridge систем\n* 🪶 Авсаархан, авч явахад хялбар\n* ✨ Premium хийц, modern дизайн\n\nVOOPOO VMATE MAX 2 — MAX нэрэндээ тохирох premium мэдрэмж."
+    },
+    {
+      "id": 954018,
+      "name": "Voopoo Vrizz 2",
+      "sku": "VPAC-954018",
+      "price": 88000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/27f9bbe1-46ad-4f3e-916f-93cd01366e51.jpg",
+        "https://cdn.zochil.shop/d213f450-c2cb-4899-abf8-5891bf64b0b6.jpg",
+        "https://cdn.zochil.shop/eed5f4e0-0442-4674-aea3-4eeb580ac4fb.jpg",
+        "https://cdn.zochil.shop/bbcbd96b-ccc8-42ba-97a2-bc37d0f65484.jpg",
+        "https://cdn.zochil.shop/8a9a9ff6-28e3-4276-b086-580a7fd85567.jpg",
+        "https://cdn.zochil.shop/fd6b4385-d15d-4058-9169-3933bd7c6773.jpg"
+      ],
+      "shortDescription": "VOOPOO RIZZ 2 нь өдөр тутам авч явахад эвтэйхэн, орчин үеийн минимал дизайнтай, хэрэглэхэд хялбар pod төхөөрөмж.\n\n✨ Онцлох зүйлс\n\n* 🔋 Удаан ашиглах боломжтой battery\n* ⚡ Тогтвортой ажиллагаа\n* 💨 Чадварлаг airflow систем\n* 🖥️ Тод, ойлгомжтой дэлгэц\n* 🔌 Type-C цэнэглэлт\n* 🧩 Солих боломжтой cartridge\n* 🪶 Хөнгөн, авсаархан дизайн\n* 🎨 Стильтэй өнгөний сонголтууд\n\nVOOPOO RIZZ 2 — энгийн, авсаархан, өөрийн гэсэн өнгө төрхтэй."
+    },
+    {
+      "id": 954012,
+      "name": "Voopoo H40 Pro",
+      "sku": "VPAC-954012",
+      "price": 180000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [],
+      "images": [
+        "https://cdn.zochil.shop/61b4d89e-2029-4119-8218-cd154345ee13.jpg",
+        "https://cdn.zochil.shop/6f1eedc1-38b0-4bfc-b150-33a59cf1640e.jpg",
+        "https://cdn.zochil.shop/c578fe60-20b1-4fcb-9d16-c897c09fa886.jpg",
+        "https://cdn.zochil.shop/4e10af07-014b-4fa3-98c4-1ffc4d99e227.jpg",
+        "https://cdn.zochil.shop/a1f1b378-61aa-4ef4-977d-b48f2cf1f641.jpg",
+        "https://cdn.zochil.shop/bcc1acd7-10ff-4717-ae12-f0b9bf184a88.jpg",
+        "https://cdn.zochil.shop/b820330c-38dd-4ead-a274-c810e47a8128.jpg"
+      ],
+      "shortDescription": "VOOPOO H40 PRO ⚡\n\nХүч, стиль, технологийг нэг дор багтаасан шинэ үеийн pod төхөөрөмж.\n\nVOOPOO H40 PRO нь гоёмсог хийц, том battery, тод дэлгэц болон хүчирхэг ажиллагааг хослуулсан H-серийн premium pod юм.\n\n✨ Онцлох боломжууд\n\n* 🔋 2000mAh battery\n* ⚡ 40W хүртэл power\n* 🖥️ Өнгөт дэлгэц\n* 🔌 Type-C хурдан цэнэглэлт\n* 💨 Airflow тохируулгатай\n* 🧩 Солих боломжтой cartridge\n* 🛡️ Олон төрлийн хамгаалалтын систем\n* 🎨 Premium, modern дизайн\n\nVOOPOO H40 PRO — авсаархан биед илүү их хүч."
+    },
+    {
+      "id": 934858,
+      "name": "Kyotto Juice",
+      "sku": "VPAC-934858",
+      "price": 40000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/4183af1a-ab00-4d85-9eba-cd92a486868b.jpg",
+        "https://cdn.zochil.shop/1ddf0bbf-f26d-47e0-919e-68e608e3b7cd.jpg"
+      ],
+      "shortDescription": "Kyotto Japan Juice \n3.5% никотин\n30мл"
+    },
+    {
+      "id": 915553,
+      "name": "Wenax m2 pod",
+      "sku": "VPAC-915553",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/8028df76-87a2-4ad9-88c8-de89623db053.jpg",
+        "https://cdn.zochil.shop/4ee66bc2-b67c-4468-ac7f-aeb613958d83.jpg"
+      ],
+      "shortDescription": "Geekvape Wenax m2 под\n1.2ohm"
+    },
+    {
+      "id": 907795,
+      "name": "Airmate POD",
+      "sku": "VPAC-907795",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/202eae43-3094-44ec-a967-6c477a3ef3f3.jpg"
+      ],
+      "shortDescription": "Airmate Airpen-д таарах под ширхэг\n0.9ohm"
+    },
+    {
+      "id": 903635,
+      "name": "Humocase",
+      "sku": "VPAC-903635",
+      "price": 70000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e3a825ab-0823-47f0-a8b5-2a56500dc293.jpg"
+      ],
+      "shortDescription": "HUMO CASE 📱💨\n\nУтасны гэр болон вэйпийг нэг төхөөрөмжид нэгтгэсэн өвөрмөц загвар. Загварлаг хийц, авсаархан дизайнтай тул өдөр тутам авч явахад тохиромжтой.\n\n✅ 30,000 хүртэл соролт\n✅5% nicotine \n✅ Type-C цэнэглэлт\n✅ Ухаалаг LED дэлгэц\n✅ Хүчтэй батарей\n✅ iPhone-д зориулсан загваруудтай\n\nУтасны гэрээ ч, вэйпээ ч нэг дор шийдэхийг хүсвэл HUMO CASE таны сонголт. ✨📱💨"
+    },
+    {
+      "id": 902226,
+      "name": "Voopoo Drag 6",
+      "sku": "VPAC-902226",
+      "price": 300000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/655fc062-5027-4fae-8d1b-9820fca90ab3.jpg",
+        "https://cdn.zochil.shop/c169c5d8-c35a-4f78-9080-a4b0a83e7d60.jpg",
+        "https://cdn.zochil.shop/a688d69b-20ba-4ff8-b899-b3266e5aa0ac.jpg"
+      ],
+      "shortDescription": "VOOPOO брэндийн шинэ үеийн хүчирхэг төхөөрөмж. 4400mAh багтаамжтай батарейтай тул удаан ашиглах боломжтой бөгөөд 220W хүртэл хүчин чадал гаргана. Том өнгөт дэлгэц, хурдан Type-C цэнэглэлт, шинэ UFORCE-X Tank II-тойгоороо илүү амттай, өтгөн уур мэдрүүлнэ.\n\nҮзүүлэлтүүд\n• Батарей: 4400mAh (2200mAh × 2)\n• Хүчин чадал: 5W–220W\n• Дэлгэц: 1.66” TFT Color Screen\n• Цэнэглэлт: Type-C 5V/3A Fast Charging\n• Tank багтаамж: 5ml\n• Coil: PnP X Series Compatible\n• Горим: SMART / RBA / TC-TCR  \n\nХайрцагт дагалдах зүйлс\n• 1 × DRAG 6 Device\n• 1 × UFORCE-X Tank II (5ml)\n• 1 × PnP X 0.15Ω Coil\n• 1 × PnP X 0.3Ω Coil\n• 1 × Нөөц шил (Spare Glass)\n• 1 × Silicon Rubber Pack (жийргэвчний багц)\n• 1 × Type-C Cable\n• 1 × User Manual"
+    },
+    {
+      "id": 899477,
+      "name": "Geekvape Wenax M2",
+      "sku": "VPAC-899477",
+      "price": 69000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/f90de5b9-c2c6-4aed-a7a0-fe7d64d1d908.jpg",
+        "https://cdn.zochil.shop/775e4792-5419-4dc5-8006-570196f40bae.jpg"
+      ],
+      "shortDescription": "Geekvape Wenax M2 нь хөнгөн, авсаархан хийцтэй дахин цэнэглэгддэг төхөөрөмж юм. 1200mAh багтаамжтай батерейтай бөгөөд USB Type-C хурдан цэнэглэлтийг дэмждэг. Энгийн хэрэглээнд тохиромжтой, ашиглахад хялбар загвар бөгөөд. Минималист дизайн, тав тухтай барилт, удаан ажиллах хүчин чадлаараа өдөр тутмын хэрэглээнд зориулагдсан.\n\nҮзүүлэлтүүд:\n• Батерей: 1200mAh\n• Цэнэглэлт: USB Type-C\n• Картрижийн багтаамж: 2мл\n• Гаралтын чадал: 16W хүртэл\n• Хөнгөн, авсаархан дизайн\n• Ашиглахад хялбар ажиллагаа"
+    },
+    {
+      "id": 798532,
+      "name": "Voopoo Argus P3",
+      "sku": "177378484",
+      "price": 155000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/ece98832-3d11-40df-a430-4ab8afad0bb8.jpg",
+        "https://cdn.zochil.shop/b153336c-eca6-45e0-bd20-1dd15ee2862b.jpg",
+        "https://cdn.zochil.shop/e3f6c911-f481-4e47-9e3f-67fc536f423c.jpg",
+        "https://cdn.zochil.shop/65025674-31f9-4df2-8469-61bc6ba96667.jpg",
+        "https://cdn.zochil.shop/7cad0736-a275-43f6-ba70-a14610455d52.jpg"
+      ],
+      "shortDescription": "VOOPOO ARGUS P3 ирлээдээ яааая 🔥\n\nARGUS цувралын шинэ загвар Argus P3 нь энгийн хэрэглээнд зориулагдсан, цэгцтэй дизайнтай pod систем.\niCOSM coil технологитой тул амт тогтвортой, соролт жигд мэдрэгдэнэ.\nАвсаархан хэрнээ бат бөх хийцтэй, өдөр тутамд авч явахад тохиромжтой.\n\n🔹 iCOSM pod технологи\n🔹 Автомат соролт\n🔹 Type-C цэнэглэлт\n🔹 Хөнгөн, минимал дизайн"
+    },
+    {
+      "id": 745469,
+      "name": "Vmate E2",
+      "sku": "VPAC-745469",
+      "price": 155000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/80df0db4-ec8c-4cb1-ac73-905de65d2eba.jpg"
+      ],
+      "shortDescription": "VOOPOO Vmate E2 Pod Kit\n\nОнцлог шинж чанарууд \n\nГаралтын чадал: ≤30 Вт (Ухаалаг тохируулга)\nГаралтын хүчдэл: 3.2-4.2 В\nОроомгийн эсэргүүцэл: 0.4 Ω / 0.7 Ω\nБатерейны багтаамж: 1500 мАh (Суурилагдсан)\nЦэнэглэх гүйдэл: C төрөл 5 В/2 А\nАгаарын урсгалын тохируулга: Шатлалгүй агаарын урсгалын хяналт\nИнтерактив дэлгэц: Өнгөлөг индикатор + Батерейны түвшний дэлгэц\nБүтээгдэхүүний материал: Цайрын хайлш + Хоёр талт арьс"
+    },
+    {
+      "id": 739415,
+      "name": "Subscription 3,6,12",
+      "sku": "VPAC-739415",
+      "price": 165000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7294,
+        7292,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/dd8c6090-a835-428a-8b6a-9689ded4f3f4.jpg"
+      ],
+      "shortDescription": "Доорх жишээг ашиглан “Нэмэлт тайлбар” хэсгийг бөглөнө үү.\nЖишээ нь:\n\t•\tТөхөөрөмжийн нэр: Voopoo Vmate Pro\n\t•\t1-р сард авах шингэн: Alchemaster – Melon Ice\n\t•\t2-р сард авах шингэн: Nasty – Grape Ice\n\t•\t3-р сард авах шингэн: Alchemaster – Mango\nТогтмол хүргэлт авах хаяг: \n👉 Бүх сарын шингэн адилхан байж болно.\n\nХүргэлт нь сар бүрийн 15-ны өдөр 19:00 цагаас хойш хийгдэнэ."
+    },
+    {
+      "id": 722522,
+      "name": "Voopoo Vmate Pro 2.0",
+      "sku": "VPAC-722522",
+      "price": 150000,
+      "salePrice": 130000,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/433315b2-0166-457e-a77a-9b9b11105fb5.jpg",
+        "https://cdn.zochil.shop/ae8b7231-d60f-4c19-a1d2-724e953a738c.jpg",
+        "https://cdn.zochil.shop/4a918d0c-413b-45fb-9efd-59a3c1f6b0f2.jpg"
+      ],
+      "shortDescription": "•\t1,500 mAh батерей — өдрийн турш тасралтгүй ашиглахад хангалттай.\n\t•\tECO горим — ухаалаг “зөвлөх”, таны таталтыг ойлгож, шингэн ба батерейг хэмнэнэ.\n\t•\tPOWER горим — амт, үүл хоёрыг хүссэнээрээ авна.\n\t•\tPod‑оо дээд талаас дүүргэх → шингэн дүүргэхэд хялбар, цацрахгүй.\n\t•\t0.54″ OLED дэлгэц — ямар ватт, хэдэн удаа татсан, батерей хэд байгааг шууд харна."
+    },
+    {
+      "id": 690333,
+      "name": "Voopoo Drag S2/S3 coil",
+      "sku": "VPAC-690333",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/d4f4275f-44bc-42f5-be19-793b331e6da3.jpg"
+      ],
+      "shortDescription": "Voopoo Drag S2 /S3 coil\n0.3ohm\n0.6ohm"
+    },
+    {
+      "id": 690331,
+      "name": "Voopoo Argus v2 Pod",
+      "sku": "VPAC-690331",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e8daaf63-d75b-42f0-9d1d-540080151bef.jpg"
+      ],
+      "shortDescription": "Voopoo Argus-ийн бүх загварт таарна \nicosm 2.0 V2 pod 0.7ohm"
+    },
+    {
+      "id": 690328,
+      "name": "Nasty Juice 60ml",
+      "sku": "VPAC-690328",
+      "price": 40000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/2a138fd4-55c1-4b80-ba3c-212cdeebd739.jpg"
+      ],
+      "shortDescription": "Nasty Juice 60ml \n0.3% никотин"
+    },
+    {
+      "id": 687414,
+      "name": "Voopoo Argus Klyc",
+      "sku": "VPAC-687414",
+      "price": 85000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/0935d8ab-3d51-4b86-9eba-5822b0e35316.jpg",
+        "https://cdn.zochil.shop/8ed5a832-9e45-455e-9fb2-a4be0bd795e3.jpg",
+        "https://cdn.zochil.shop/2572c4cc-a53a-4925-af5e-0ecc0a07209c.jpg",
+        "https://cdn.zochil.shop/983f0eb8-fdda-421f-87e4-62c5f1dd52bb.jpg",
+        "https://cdn.zochil.shop/2ebb4c48-a07d-4068-a2b2-f2f5b9d32c13.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 660208,
+      "name": "Voopoo Drag S2",
+      "sku": "VPAC-660208",
+      "price": 180000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/aa6b1cd2-53ce-4e67-bc44-31849b400702.jpg",
+        "https://cdn.zochil.shop/d9ccd015-8e26-445e-b276-b8d2c2740504.jpg",
+        "https://cdn.zochil.shop/1fb2a28f-8dbf-406e-9f9b-e547bd2e7875.jpg",
+        "https://cdn.zochil.shop/be9acfe0-ddc7-40dd-99c7-6730e9bd6731.jpg",
+        "https://cdn.zochil.shop/e368e8e6-446a-4975-bce0-e013a47e9ef4.jpg"
+      ],
+      "shortDescription": "•\tVoopoo Drag S2 төхөөрөмж *1\n\t•\tPnP X DTL картридж (5 мл) *1\n\t•\tPnP X 0.3 Ω койл (суурилуулсан) *1\n\t•\tPnP X 0.2 Ω койл *1\n\t•\tХэрэглэгчийн гарын авлага *1\n\t•\tType-C цэнэглэгч кабель *1\n\t•\tPnP X карт *1 \n\t•\tГаралтын хүч: 5–60 Вт\n\t•\tБатарей: 2500 мАч суурилуулсан батарей\n\t•\tДэлгэц: 0.96 инчийн TFT дэлгэц\n\t•\tМатериал:  арьсан бүрээстэй\n\t•\tТанкны багтаамж: 5 мл (TPD хувилбар нь 2 мл)\n\t•\tИспарителийн нийцтэй байдал: PnP X цуврал\n\t•\tЦэнэглэгч порт: USB Type-C, 2А хурдан цэнэглэлтийг дэмждэг"
+    },
+    {
+      "id": 660172,
+      "name": "Voopoo Argus G3",
+      "sku": "VPAC-660172",
+      "price": 135000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/0967a831-5217-4b7a-8b5a-2387b26937fb.jpg",
+        "https://cdn.zochil.shop/659d60ce-7e2e-40ad-96ce-3b19424e2b56.jpg",
+        "https://cdn.zochil.shop/0af9cec3-0274-451d-9cea-b457db57aad0.jpg",
+        "https://cdn.zochil.shop/0b9277c7-65d7-4766-9cf9-d2e9da69a738.jpg",
+        "https://cdn.zochil.shop/321589e8-1624-4162-bc77-57d9525e1e7e.jpg"
+      ],
+      "shortDescription": "🔧 Техникийн үзүүлэлтүүд\n\t•\tХэмжээ: 120 × 26.4 × 15.1 мм\n\t•\tЖин: ойролцоогоор 62.8 грамм\n\t•\tБатарей: 1500 мАч, USB Type-C 2A хурдан цэнэглэлтэй (45 минут орчимд бүрэн цэнэглэгдэнэ)\n\t•\tГаралтын хүч: 5–30 Ватт\n\t•\tДэлгэц: 0.96 инчийн TFT өнгөт дэлгэц, 3 сэдэв, 2 анимацтай\n\t•\tГаралтын хүчдэл: 3.3–4.35 В\n\t•\tСэргийлэх функцүүд: хэт халалт, хэт цэнэглэлт, богино холболт, хэт урт соролт (8 секунд) гэх мэт хамгаалалттай\n1 × Argus G3 төхөөрөмж\n\t•\t1 × 0.4Ω Argus Top Fill Cartridge V2 (2 мл)\n\t•\t1 × 0.7Ω Argus Top Fill Cartridge V2 (2 мл)\n\t•\t1 × USB Type-C кабель\n\t•\t1 × Хүзүүний оосор\n\t•\t1 × Хэрэглэгчийн гарын авлага \n\t•\tУрт хугацааны батарей: Нэг цэнэглэлтээр 2–3 өдөр хэрэглэх боломжтой\n\t•\tХэрэглэхэд хялбар: Автомат соролт, ухаалаг горим, дэлгэцийн тохиргоо\n\t•\tАмтны өндөр чанар: iCOSM CODE 2.0 болон “golden cotton” ашигласан шинэ pod-ууд\n\t•\tЗөөврийн, хөнгөн: Гоёмсог, халаасанд багтах хэмжээтэй"
+    },
+    {
+      "id": 627673,
+      "name": "Voopoo Vmate Max",
+      "sku": "VPAC-627673",
+      "price": 150000,
+      "salePrice": 130000,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/08d11083-994e-45e6-a9a0-07e5a7682b09.jpg",
+        "https://cdn.zochil.shop/0ae9e9d6-e401-4adb-b882-3a291346e48e.jpg",
+        "https://cdn.zochil.shop/c1fb1c6f-dc42-49a6-bea6-d9117eac5481.jpg",
+        "https://cdn.zochil.shop/76b4f263-9eee-45fd-b0f3-6ebf3d5cebd8.jpg"
+      ],
+      "shortDescription": "Voopoo VMATE MAX-ийн хайрцаг дотор дараах зүйлс багтсан байдаг:\n\n✅ 1 x Voopoo VMATE MAX төхөөрөмж – Үндсэн бие (1200 мАч багтаамжтай).\n✅ 1 x VMATE V2 Pod (0.7Ω эсвэл 0.9Ω сонголттой) – Урьдчилан суулгасан coil-той pod.\n✅ 1 x Type-C цэнэглэгч кабель – Хурдан цэнэглэх зориулалттай.\n✅ 1 x Хэрэглэгчийн гарын авлага – Ашиглах заавар болон тохиргооны мэдээлэлтэй."
+    },
+    {
+      "id": 605325,
+      "name": "GEEKVAPE ZEUS ШИЛ",
+      "sku": "VPAC-605325",
+      "price": 15000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/4c7d36fd-068c-446b-befe-60b9f77d083d.jpg"
+      ],
+      "shortDescription": "Geekvape m100 буюу solo2 ZEUS subohm танк-ны шил"
+    },
+    {
+      "id": 601135,
+      "name": "Lost Vape Ursa Pocket Pod Coil",
+      "sku": "91047291047",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/2e92e748-6967-4dba-ba17-18711b827372.jpg"
+      ],
+      "shortDescription": "Lost Vape Ursa Pocket Pod Coil 1ш\n0.8ohm"
+    },
+    {
+      "id": 601133,
+      "name": "Voopoo Vrizz Pod Coil",
+      "sku": "648294729",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e49f7bf2-1d4a-4c31-9e31-ea66899213c6.jpg",
+        "https://cdn.zochil.shop/632d4f34-43a3-4a7a-89fc-04f639bcc994.jpg"
+      ],
+      "shortDescription": "Voopoo Vrizz Pod coil 1ш\n0.7ohm"
+    },
+    {
+      "id": 588163,
+      "name": "Ursa pocket",
+      "sku": "VPAC-588163",
+      "price": 175000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/8ee56713-37ab-44fc-95c1-ab54b457a241.jpg",
+        "https://cdn.zochil.shop/e2523865-ac57-43bb-b7a2-593962816266.jpg",
+        "https://cdn.zochil.shop/d62b4c7d-d478-4416-91f9-c82fa4352310.jpg",
+        "https://cdn.zochil.shop/e9d94fca-3e33-4cef-aee8-73956c5bd36d.jpg",
+        "https://cdn.zochil.shop/9e603159-0ee6-40a0-bb00-c6fa5ad6e0a0.jpg"
+      ],
+      "shortDescription": "Хайрцгандаа\n1 x Ursa Pocket-pod device\n1 x 0.6ohm Ursa Pod (2ml)\n1 x 0.8ohm Ursa Pod (2ml)\n1 x Type-C Charging Cable\n1 x Lanyard\n1 x User Manual\n1 x Warranty Card\n\nThe Lost Vape Ursa Pocket Pod Kit бол Vape болон хуучны ретро тоглоомын хослол юм. 1200mah battery болон type-c цэнэглэгчтэй,"
+    },
+    {
+      "id": 588161,
+      "name": "VOOPOO DORIC GALAXY KIT",
+      "sku": "VPAC-588161",
+      "price": 175000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7292
+      ],
+      "images": [
+        "https://cdn.zochil.shop/3c45362e-0b34-45d7-8659-e40947172a25.jpg",
+        "https://cdn.zochil.shop/ef1bf820-14df-4516-82a7-48ced25cea79.jpg"
+      ],
+      "shortDescription": "Хайрцагтаа\n\nVoopoo Doric Galaxy Vape Pen\nVoopoo Doric Galaxy 1800mAh Power Bank\n1.2 Ohm Voopoo Doric Galaxy Pod\n1 x POM Drip Tip (Pre-Installed)\n3 x Filter Drip Tips (Spare)\nUSB-C Charging Cable\nUser Manual"
+    },
+    {
+      "id": 536802,
+      "name": "Voopoo Vmate Pro Coil",
+      "sku": "VPAC-536802",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/73c60286-5c63-44e6-b496-ee5fdea95ceb.jpg"
+      ],
+      "shortDescription": "Voopoo Vmate coil \n1ш"
+    },
+    {
+      "id": 536800,
+      "name": "Voopoo Doric Galaxy S1 Coil",
+      "sku": "VPAC-536800",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e6e19268-f49c-44d5-b120-522bd563e582.jpg"
+      ],
+      "shortDescription": "Voopoo Doric Galaxy S1 coil \n1ш"
+    },
+    {
+      "id": 415142,
+      "name": "Cloud vape juice 60ML",
+      "sku": "VPAC-415142",
+      "price": 30000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7294,
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e5dee0c2-3716-4c75-85a9-33969f2aed19.webp"
+      ],
+      "shortDescription": "Энэхүү шингэн нь никотингүй. \n0%nic"
+    },
+    {
+      "id": 404608,
+      "name": "Geekvape Wenax S3 cartridge coil",
+      "sku": "123123123",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e68beacf-6f50-40e4-b49d-4010ecfe11a2.jpg",
+        "https://cdn.zochil.shop/fa0b22aa-8738-4372-a85e-31cd22435928.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 386916,
+      "name": "Цэнэглэгчтэй зүүлт VPAC",
+      "sku": "531",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/d6eb6f73-b919-4c2e-979e-1bbdbbbfb99a.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 379827,
+      "name": "SOLUS POD",
+      "sku": "VPAC-379827",
+      "price": 15000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320,
+        7320,
+        7320,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/e763c861-0789-4e39-a987-2f24be502d38.jpg"
+      ],
+      "shortDescription": "0.9ohm \nҮнэ : 1ш 15,000₮"
+    },
+    {
+      "id": 307689,
+      "name": "NOVO4 POD",
+      "sku": "VPAC-307689",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/50a1de26-b591-446b-af02-6a0a156794a3.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 307685,
+      "name": "Voopoo TPP-DM2",
+      "sku": "339988",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 1,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/c5fdc0e4-4279-4c3c-947e-9a0c0a385e29.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 307683,
+      "name": "Voopoo PnP-VM3",
+      "sku": "229988",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/90f50458-2ae6-4f95-b466-8523bcce403e.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 295147,
+      "name": "NFIX PRO ПОД",
+      "sku": "VPAC-295147",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/c97b174a-08b6-441b-858f-0f0997a2e327.jpg"
+      ],
+      "shortDescription": "койлгүй зөвхөн танк хэсэг нь \n1ширхэгийн үнэ -25,000₮"
+    },
+    {
+      "id": 261443,
+      "name": "Smok Novo 4 Kit Empty Pod",
+      "sku": "VPAC-261443",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/18ae7451-4a90-4132-8ce1-4069fdd12361.jpg"
+      ],
+      "shortDescription": "Smok novo 4-ийн Под буюу Танк"
+    },
+    {
+      "id": 216741,
+      "name": "Hooloo 5% nicotine",
+      "sku": "VPAC-216741",
+      "price": 40000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7294,
+        7294
+      ],
+      "images": [
+        "https://cdn.zochil.shop/aad85837-0ad4-4c4f-bbaf-20e033478ef0.jpg",
+        "https://cdn.zochil.shop/db1c11fc-ca51-4d33-bca0-fd5e3d6c6ab4.jpg",
+        "https://cdn.zochil.shop/2bc42cbf-d8c0-471b-9883-3290721fd8c5.jpg"
+      ],
+      "shortDescription": "Hooloo juice 5% -ийн никотиний агууламжтай 30ml"
+    },
+    {
+      "id": 209192,
+      "name": "Relx Цэнэглэдэг под(refill pod)",
+      "sku": "134567",
+      "price": 15000,
+      "salePrice": null,
+      "stock": 0,
+      "featured": false,
+      "categoryIds": [
+        7320,
+        627,
+        630,
+        536,
+        7320,
+        7320,
+        627,
+        630,
+        536,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/69e34b43-db15-406d-8a63-432c68cb2bbd.jpg",
+        "https://cdn.zochil.shop/6e172b14-3f9f-4a77-93f9-3f40ed088a6a.jpg",
+        "https://cdn.zochil.shop/a0ea5dba-dd88-4cc9-9115-e00e2b6e2037.jpg"
+      ],
+      "shortDescription": "Relx infinity/essential/classic цэнэглэдэг под буюу refill pod 2.5мл. Нэг под нь 15-20 удаа дахин ашиглах боломжтой. 1ш үнэ 15,000мнт"
+    },
+    {
+      "id": 193334,
+      "name": "ZEUS X SUB OHM COIL 0.2",
+      "sku": "VPAC-193334",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 17,
+      "featured": false,
+      "categoryIds": [],
+      "images": [
+        "https://cdn.zochil.shop/34a14f02-bd73-4f31-8f2f-9880b3bc88da.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 21235,
+      "name": "SUPERMESH COIL X1 geekvape",
+      "sku": "2002",
+      "price": 20000,
+      "salePrice": null,
+      "stock": 3,
+      "featured": false,
+      "categoryIds": [
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/2aed1dc0-3a21-4419-a356-ea78d5027b45.jpg"
+      ],
+      "shortDescription": ""
+    },
+    {
+      "id": 21165,
+      "name": "JUUL CHARGER",
+      "sku": "0002",
+      "price": 25000,
+      "salePrice": null,
+      "stock": 4,
+      "featured": false,
+      "categoryIds": [
+        7293,
+        7320
+      ],
+      "images": [
+        "https://cdn.zochil.shop/1b358bf8-c551-4bcc-aabb-ae4e82696100.jpg"
+      ],
+      "shortDescription": ""
+    }
+  ],
+  "totalCount": 49
+}
