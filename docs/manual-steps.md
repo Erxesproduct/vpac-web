@@ -21,3 +21,11 @@
   3. Map product categories (`VAPE`, `Шингэн`, `Шүүлтүүр, дагалдах хэрэгсэл`) to their corresponding eBarimt classification codes (БҮНА).
   4. Link eBarimt receipt generation to paid e-Commerce orders so individual (хувь хүн) and organization (байгууллага) receipts are issued automatically upon QPay confirmation.
   5. Run a test receipt and verify lottery/QR output in the PosAPI portal.
+
+## [1.4] Configure delivery zones, fees, and order statuses
+
+- **Admin path:** `Settings → e-Commerce → Delivery zones` and `Settings → e-Commerce → Order statuses`
+- **Configured in storefront (`src/data/fulfillment.ts`) and to be mirrored in erxes 3.0 admin:**
+  - **Улаанбаатар — Үндсэн хүргэлт:** `7,500₮` (Free delivery at `≥ 60,000₮`; orders confirmed before 09:00 ship same day, otherwise next day).
+  - **Дэлгүүрээс өөрөө авах:** `0₮` (`ХУД 18-р хороо Gerlug Vista 58/8`).
+  - **Order statuses:** `pending_payment` → `paid` → `preparing` → `out_for_delivery` → `delivered` / `cancelled`.

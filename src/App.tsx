@@ -11,6 +11,11 @@ import {
   X,
 } from 'lucide-react';
 import { catalog, formatMnt, getEffectivePrice } from './data/catalog';
+import {
+  calculateDeliveryFee,
+  DELIVERY_ZONES,
+  type DeliveryZoneId,
+} from './data/fulfillment';
 import type { CartItem, Product } from './types';
 
 type SortOption = 'featured' | 'price-asc' | 'price-desc';
@@ -21,6 +26,7 @@ export default function App() {
   const [sort, setSort] = useState<SortOption>('featured');
   const [cart, setCart] = useState<CartItem[]>([]);
   const [cartOpen, setCartOpen] = useState(false);
+  const [deliveryZone, setDeliveryZone] = useState<DeliveryZoneId>('ub-standard');
 
   const filteredProducts = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -46,6 +52,10 @@ export default function App() {
     (sum, item) => sum + getEffectivePrice(item.product) * item.quantity,
     0,
   );
+  const deliveryFee = cart.length > 0 ? calculateDeliveryFee(deliveryZone, subtotal) : 0;
+  const grandTotal = subtotal + deliveryFee;
+  const selectedZoneObj =
+    DELIVERY_ZONES.find((z) => z.id === deliveryZone) ?? DELIVERY_ZONES[0];
 
   function addToCart(product: Product) {
     setCart((prev) => {
@@ -312,9 +322,41 @@ export default function App() {
               )}
             </div>
             <div className="drawer-footer">
+              <div>
+                <label
+                  htmlFor="delivery-zone-select"
+                  style={{ display: 'block', fontSize: 12, color: 'var(--muted)', marginBottom: 6 }}
+                >
+                  Хүргэлтийн бүс
+                </label>
+                <select
+                  id="delivery-zone-select"
+                  className="select"
+                  style={{ width: '100%' }}
+                  value={deliveryZone}
+                  onChange={(e) => setDeliveryZone(e.target.value as DeliveryZoneId)}
+                >
+                  {DELIVERY_ZONES.map((z) => (
+                    <option key={z.id} value={z.id}>
+                      {z.title} ({z.fee === 0 ? 'Үнэгүй' : formatMnt(z.fee)})
+                    </option>
+                  ))}
+                </select>
+                <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
+                  {selectedZoneObj.eta}
+                </div>
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 14 }}>
+                <span style={{ color: 'var(--muted)' }}>Барааны дүн</span>
+                <span>{formatMnt(subtotal)}</span>
+              </div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 14 }}>
+                <span style={{ color: 'var(--muted)' }}>Хүргэлт</span>
+                <span>{deliveryFee === 0 ? 'Үнэгүй' : formatMnt(deliveryFee)}</span>
+              </div>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontWeight: 700 }}>
                 <span>Нийт дүн</span>
-                <span>{formatMnt(subtotal)}</span>
+                <span>{formatMnt(grandTotal)}</span>
               </div>
             </div>
           </aside>
